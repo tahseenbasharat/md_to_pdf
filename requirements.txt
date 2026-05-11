@@ -1,0 +1,5 @@
+streamlit>=1.40
+markdown>=3.7
+pymdown-extensions>=10.11
+weasyprint>=63.0
+Pygments>=2.18

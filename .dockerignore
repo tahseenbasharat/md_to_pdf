@@ -1,0 +1,10 @@
+output/*
+!output/.gitkeep
+.git
+.gitignore
+__pycache__
+*.pyc
+.venv
+.DS_Store
+.claude
+README.md
